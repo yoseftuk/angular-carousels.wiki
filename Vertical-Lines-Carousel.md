@@ -1,13 +1,13 @@
 ### Import the component
 add to the app.module.ts
 ```js
-import { CarouselLinesVertical } from './way/to/path/carousels/carousel-line-vertical.component';
+import { CarouselLinesVerticalComponent } from './way/to/path/carousels/carousel-line-vertical.component';
 ```
 
 and in the `@NgModule` -> `declarations:`
 ```ts
 ...
-CarouselLinesVertical,
+CarouselLinesVerticalComponent,
 ...
 ```
 
