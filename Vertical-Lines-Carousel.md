@@ -15,15 +15,16 @@ CarouselLinesVertical,
 
 ### Create the Component
 
-required props:
+**required props:**
  - name: urls
  - type: string[] ( - the urls for images you want to pass into the carousel )
 
-example:
+**example:**
  - in the class:
 ```ts
    urls = ['url1.jpg', 'url2.jpg', 'url3.jpg'];
 ```
+ - in the html:
 ```jsx
     <app-carousel-lines-vertical [urls]="myUrls"></app-carousel-lines-vertical>
 ```
