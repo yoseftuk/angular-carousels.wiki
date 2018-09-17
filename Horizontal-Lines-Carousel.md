@@ -1,5 +1,3 @@
-# Vertical Lines Carousel
-
 ### Import the component
 add to the app.module.ts
 ```js
