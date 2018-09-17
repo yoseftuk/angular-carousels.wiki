@@ -28,4 +28,4 @@ example:
 
 ### Costumisation props
 
- - interval (number): set the interval in milliseconds between change of images (default: 6000)
+ - interval (number): set the interval in milliseconds between change of images (default: 5000)
